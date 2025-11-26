@@ -1,0 +1,32 @@
+
+/* selector general universal */
+*{
+    margin: 0;
+    padding: 0;   
+    font-size: 5px¿; 
+}
+/* selector de etiqueta */
+body{
+    background-color: #232323;
+    color: #fff;
+}
+/* selector de clase */
+.btn{
+    background-color: aquamarine;
+    padding: 15px;
+}
+/* selector id */
+#social-icons{
+    background-color: orangered;
+}
+/* selector avanzado */
+#social-icons .btn{
+    border-radius: 18px;
+}   
+/* pseudoclase */
+.btn:hover{
+    background-color: blueviolet;
+    color: white;
+}
+/* pseudoelemento */
+
